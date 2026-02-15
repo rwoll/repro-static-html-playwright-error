@@ -1,0 +1,32 @@
+{
+  "name": "repro-static-html-playwright-error",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npx playwright test",
+    "cli": "tsc && node dist/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rwoll/repro-static-html-playwright-error.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rwoll/repro-static-html-playwright-error/issues"
+  },
+  "homepage": "https://github.com/rwoll/repro-static-html-playwright-error#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "react-dom": "^19.2.4"
+  }
+}
